@@ -1,0 +1,30 @@
+<!-- Add this section inside your standard page layout -->
+<div class="checkout-container" style="max-width: 800px; margin: 50px auto; padding: 20px; background: white; border-radius: 8px;">
+    <h2 style="color: var(--primary-navy); margin-bottom: 20px;">Payment Method</h2>
+    <form id="checkoutForm">
+        <div class="payment-methods" style="display: flex; gap: 20px; margin-bottom: 30px;">
+            <label style="cursor:pointer; border: 1px solid #ccc; padding: 10px; border-radius: 5px;">
+                <input type="radio" name="payment" value="bKash" required> bKash
+            </label>
+            <label style="cursor:pointer; border: 1px solid #ccc; padding: 10px; border-radius: 5px;">
+                <input type="radio" name="payment" value="Nagad"> Nagad
+            </label>
+            <label style="cursor:pointer; border: 1px solid #ccc; padding: 10px; border-radius: 5px;">
+                <input type="radio" name="payment" value="SSLCommerz"> Card / SSLCommerz
+            </label>
+            <label style="cursor:pointer; border: 1px solid #ccc; padding: 10px; border-radius: 5px;">
+                <input type="radio" name="payment" value="COD"> Cash on Delivery
+            </label>
+        </div>
+        <button type="submit" class="btn-gold" style="width: 100%;">Confirm Order</button>
+    </form>
+</div>
+<script>
+    document.getElementById('checkoutForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const method = document.querySelector('input[name="payment"]:checked').value;
+        alert(`Proceeding to ${method} secure payment gateway... (API Integration Required)`);
+        localStorage.removeItem('ss_cart'); // Clear cart
+        window.location.href = 'orders.html'; // Redirect to order success
+    });
+</script>

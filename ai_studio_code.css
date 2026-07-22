@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
+
+:root {
+    /* Color Palette Inspired by Uploaded Images */
+    --primary-navy: #0B1B32;
+    --primary-gold: #C79A43;
+    --bg-cream: #F5F2EA;
+    --text-dark: #1A1A1A;
+    --white: #FFFFFF;
+    
+    /* Typography */
+    --font-main: 'Montserrat', sans-serif;
+    --font-accent: 'Playfair Display', serif;
+    
+    /* Effects */
+    --gold-gradient: linear-gradient(135deg, #C79A43 0%, #E6C27A 50%, #C79A43 100%);
+    --shadow-soft: 0 4px 20px rgba(11, 27, 50, 0.08);
+    --shadow-hover: 0 10px 30px rgba(199, 154, 67, 0.2);
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* Dark Mode Variables */
+[data-theme="dark"] {
+    --bg-cream: #121212;
+    --white: #1E1E1E;
+    --text-dark: #F5F2EA;
+    --primary-navy: #1A2A42;
+    --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: var(--font-main); background-color: var(--bg-cream); color: var(--text-dark); overflow-x: hidden; transition: var(--transition); }
+a { text-decoration: none; color: inherit; }
+li { list-style: none; }
+
+/* Navbar */
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background: var(--white); box-shadow: var(--shadow-soft); position: sticky; top: 0; z-index: 1000; }
+.logo { font-size: 28px; font-weight: 800; color: var(--primary-navy); display: flex; align-items: center; gap: 10px; }
+.logo span { color: var(--primary-gold); }
+.nav-links { display: flex; gap: 30px; font-weight: 600; }
+.nav-links a:hover { color: var(--primary-gold); transition: var(--transition); }
+.nav-actions { display: flex; gap: 20px; align-items: center; }
+.btn-gold { background: var(--gold-gradient); color: var(--primary-navy); padding: 10px 25px; border-radius: 4px; font-weight: 700; border: none; cursor: pointer; transition: var(--transition); }
+.btn-gold:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+
+/* Hero Banner (Matching Image 2) */
+.hero { display: flex; align-items: center; justify-content: space-between; padding: 50px 5%; min-height: 80vh; position: relative; overflow: hidden; }
+.hero-text { flex: 1; z-index: 2; }
+.hero-text h1 { font-size: 4rem; color: var(--primary-navy); font-weight: 800; line-height: 1.1; margin-bottom: 20px; text-transform: uppercase; }
+.hero-text h1 span { color: var(--primary-gold); }
+.hero-text .subtitle { font-family: var(--font-accent); font-size: 1.5rem; font-style: italic; color: var(--primary-gold); margin-bottom: 30px; }
+.hero-image { flex: 1; position: relative; z-index: 1; text-align: center; }
+.hero-image img { max-width: 100%; height: auto; border-radius: 10px; box-shadow: var(--shadow-soft); }
+
+/* Features Badge Section */
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 40px 5%; background: var(--white); text-align: center; border-top: 2px solid var(--primary-gold); border-bottom: 2px solid var(--primary-gold); }
+.feature-card { padding: 20px; }
+.feature-card i { font-size: 40px; color: var(--primary-gold); margin-bottom: 15px; }
+.feature-card h3 { color: var(--primary-navy); font-size: 16px; margin-bottom: 8px; text-transform: uppercase; }
+.feature-card p { font-size: 13px; color: #666; }
+
+/* Product Grid */
+.section-title { text-align: center; font-size: 2.5rem; color: var(--primary-navy); margin: 60px 0 30px; }
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; padding: 0 5% 60px; }
+.product-card { background: var(--white); border-radius: 8px; overflow: hidden; box-shadow: var(--shadow-soft); transition: var(--transition); border: 1px solid transparent; }
+.product-card:hover { border-color: var(--primary-gold); transform: translateY(-5px); }
+.product-image { width: 100%; height: 300px; object-fit: cover; }
+.product-info { padding: 20px; text-align: center; }
+.product-title { font-weight: 700; color: var(--primary-navy); margin-bottom: 10px; }
+.product-price { color: var(--primary-gold); font-size: 1.2rem; font-weight: 800; margin-bottom: 15px; }
+
+/* Loaders & Utilities */
+.hidden { display: none !important; }

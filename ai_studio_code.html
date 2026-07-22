@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPPING SOLUTION | Smart Choice, Better Style</title>
+    
+    <!-- SEO & Open Graph Meta Tags -->
+    <meta name="description" content="Premium Men's & Women's Fashion. Quality, Style, Trust. Shop the latest trendy designs. Nationwide delivery in Bangladesh.">
+    <meta property="og:title" content="SHOPPING SOLUTION">
+    <meta property="og:description" content="Boost Your Confidence with the Smart Choice. Premium Fashion.">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:type" content="website">
+    
+    <!-- CSS & Icons -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Schema.org Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Shopping Solution",
+      "url": "https://www.shoppingsolution.com.bd/"
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-crown" style="color: var(--primary-gold);"></i> 
+            SS <span>SHOPPING SOLUTION</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html" data-i18n="home">Home</a></li>
+            <li><a href="products.html?gender=men" data-i18n="mens">Men's</a></li>
+            <li><a href="products.html?gender=women" data-i18n="womens">Women's</a></li>
+            <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button id="langToggle" class="btn-icon">EN / BN</button>
+            <button id="themeToggle" class="btn-icon"><i class="fa-solid fa-moon"></i></button>
+            <a href="cart.html" class="cart-icon"><i class="fa-solid fa-cart-shopping"></i> <span id="cartCount">0</span></a>
+            <a href="login.html" id="authBtn" class="btn-gold" data-i18n="login">Login</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-text">
+            <h1 data-i18n="hero_title">Smart Choice,<br><span>Better Style</span></h1>
+            <p class="subtitle" data-i18n="hero_subtitle">Your Style, Our Responsibility.</p>
+            <a href="#shop" class="btn-gold" data-i18n="shop_now">Shop Premium Collection</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=800&q=80" alt="Premium Fashion" loading="lazy">
+        </div>
+    </header>
+
+    <!-- Feature Badges -->
+    <section class="features">
+        <div class="feature-card">
+            <i class="fa-solid fa-medal"></i>
+            <h3 data-i18n="feat_1_title">Premium Quality</h3>
+            <p data-i18n="feat_1_desc">We ensure the best quality for you.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fa-solid fa-shirt"></i>
+            <h3 data-i18n="feat_2_title">Stylish Collection</h3>
+            <p data-i18n="feat_2_desc">Trendy designs for the modern you.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fa-solid fa-truck-fast"></i>
+            <h3 data-i18n="feat_3_title">Fast & Safe Delivery</h3>
+            <p data-i18n="feat_3_desc">Nationwide delivery with care.</p>
+        </div>
+        <div class="feature-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3 data-i18n="feat_4_title">Trusted Service</h3>
+            <p data-i18n="feat_4_desc">Your trust is our highest priority.</p>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="shop">
+        <h2 class="section-title" data-i18n="featured_products">Featured Products</h2>
+        <div class="product-grid" id="productContainer">
+            <!-- Products injected via app.js -->
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script type="module" src="js/firebase-config.js"></script>
+    <script type="module" src="js/language.js"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
